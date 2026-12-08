@@ -1,8 +1,7 @@
 import { Link } from 'react-router-dom';
-import { FaGithub, FaLinkedin, FaFileAlt } from 'react-icons/fa';
+import { FaGithub, FaLinkedin } from 'react-icons/fa';
 import './AboutMe.css';
 import profileImage from '../../assets/images/profile.webp';
-import cv from '../../assets/cv/Allen-Gleeson.pdf';
 
 const bio = 'Software Engineer with experience maintaining and extending production web applications using Python, JavaScript, and React. Worked on internal tools, API integrations, and database-backed features in live systems. Also experienced with Java and Spring through academic projects. Recently completed a Higher Diploma in Science in Computing.';
 
@@ -22,14 +21,12 @@ const AboutMe = () => {
                 <p className="hero-bio">{bio}</p>
                 <div className="btn-row">
                     <Link to="/projects" className="btn-accent">View projects</Link>
+                    <a href="#work-with-me" className="btn-outline-accent">Work with me</a>
                     <a href="https://github.com/AllenGleeson" className="btn-outline-accent">
                         <FaGithub /> GitHub
                     </a>
                     <a href="https://www.linkedin.com/in/allen-gleeson" className="btn-outline-accent">
                         <FaLinkedin /> LinkedIn
-                    </a>
-                    <a href={cv} className="btn-outline-accent" target="_blank" rel="noopener noreferrer">
-                        <FaFileAlt /> CV
                     </a>
                 </div>
             </div>

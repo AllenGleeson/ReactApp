@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import ProjectCard from '../features/projects/ProjectCard';
 import './ProjectsPage.css';
-import projects from '../data/projects.json';
+import projects from '../features/projects/projectData';
 
 // Too common to be useful as filters.
 const GENERIC = new Set(['HTML', 'CSS']);

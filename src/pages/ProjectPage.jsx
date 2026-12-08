@@ -1,6 +1,6 @@
 import { Link, useParams } from 'react-router-dom';
 import { FaGithub, FaExternalLinkAlt, FaArrowLeft } from 'react-icons/fa';
-import projectsData from '../data/projects.json';
+import projectsData from '../features/projects/projectData';
 import './ProjectPage.css';
 import Highlight from '../features/projects/Highlight';
 import VimeoPlayer from '../features/projects/VimeoPlayer';

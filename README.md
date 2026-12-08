@@ -31,7 +31,7 @@ src/
   hooks/              shared React hooks
   styles/global.css   theme colours (light and dark) and shared buttons, tags and sections
   data/               all site content as JSON
-  assets/             profile photo and CV
+  assets/             profile photo
   test/setup.js       test environment setup
 ```
 
@@ -40,7 +40,7 @@ src/
 
 ## Pages
 
-- **Home**: intro, featured projects carousel, in-development project with a live device preview, experience timeline, then skills and qualifications.
+- **Home**: intro, featured projects carousel, experience timeline, then skills and qualifications. An optional "In Development" section (`src/features/home/InDevelopment.jsx`, data in `src/data/inDevelopment.json`) is currently commented out in `HomePage.jsx`.
 - **Projects**: every project as a card, with a filter for common technologies.
 - **Project**: overview, technologies, optional video, live device preview, highlights, goal/challenges/final thoughts, and links to the previous and next project. Each project's `colorTheme[0]` sets its accent colour.
 

@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import Carousel from 'react-bootstrap/Carousel';
 import './FeaturedProjects.css';
-import projects from '../../data/projects.json';
+import projects from './projectData';
 import { overviewImageUrl } from './projectUtils';
 
 const featured = projects.filter((project) => project.fields.featured);

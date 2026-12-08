@@ -1,11 +1,151 @@
 [
     {
+        "pk": 18,
+        "slug": "barron-sports",
+        "fields": {
+            "title": "Barron Sports",
+            "overviewDescription": "Barron Sports is the website for a shooting and outdoor equipment shop in Ennis, Co. Clare. It showcases the shop’s firearms, optics, DogTrace systems and accessories, its brands, special offers and gunsmithing services. Built with Next.js, React, TypeScript and Tailwind CSS and hosted on Vercel, it uses Supabase for the database, admin sign-in and image storage, and Resend for contact form email. Shop staff keep offers, packages and services up to date from an admin area.",
+            "overviewImage": "barron-sports-overview.webp",
+            "shortDescription": "Website for a shooting and outdoor equipment shop in Ennis, with a product catalogue, special offers, gunsmithing services and an admin area for shop staff.",
+            "featured": true,
+            "mobileVersion": true,
+            "date": "2026",
+            "colorTheme": [
+                "#c9b07a",
+                "#1e271c",
+                "#aeac7a"
+            ],
+            "technologies": [
+                "Next.js",
+                "React",
+                "TypeScript",
+                "Tailwind CSS",
+                "Supabase",
+                "PostgreSQL",
+                "Resend",
+                "Vercel",
+                "ESLint"
+            ],
+            "links": {
+                "link": [
+                    "https://www.barronsports.ie/"
+                ],
+                "linkName": [
+                    "Live Site"
+                ]
+            },
+            "fields": {
+                "sectionTitle": [
+                    "Product Catalogue",
+                    "Special Offers & Packages",
+                    "Gunsmithing Services",
+                    "Admin Area",
+                    "Contact Form",
+                    "Stock Import"
+                ],
+                "descriptions": [
+                    "Rifles, shotguns, night vision and optics, DogTrace systems, flashlights and accessories, each with its own page, plus a page for the brands the shop stocks.",
+                    "Special offers and packages are edited in the admin area and saved to the Supabase database, so changes appear on the live site straight away.",
+                    "The shop’s in-house gunsmithing, from repairs and parts to barrel threading, dent removal and custom rifles, is presented on the home page and also managed from the admin area.",
+                    "Admins sign in with Supabase Auth and an admin role. New admins can be invited from the site, and the owner’s super admin account can be seen but not changed or removed by other admins.",
+                    "Messages are emailed to the shop’s inbox through Resend from the shop’s own domain, with the visitor as the reply-to. Locally, messages are saved as files instead of being sent, so the form can be tested safely.",
+                    "A Python script reads the shop’s stock spreadsheet and regenerates the firearm stock data used by the site."
+                ]
+            },
+            "endDescriptions": {
+                "titles": [
+                    "Goal",
+                    "Challenges",
+                    "Final Thoughts"
+                ],
+                "descriptions": [
+                    "To give a local shop a modern website that shows its stock, offers and services, and lets staff keep key content up to date themselves.",
+                    "Contact email had to send from the shop’s own domain without disturbing its existing mailbox, so the sending records sit on separate sub-domains. The admin roles also needed a protected owner account that other admins can see but not change or remove.",
+                    "New features can be switched on once their services are set up, so the site could launch early and grow. Offers, packages and services already live in the database, which leaves a clear path to moving the rest of the catalogue there too."
+                ]
+            }
+        }
+    },
+    {
+        "pk": 17,
+        "slug": "summit-football-league",
+        "fields": {
+            "title": "Summit Football League",
+            "overviewDescription": "Summit Football League is a website for an amateur football league. Visitors can follow news, league tables, fixtures and results, and club pages, while league staff get an admin area to manage all of it. Built with Next.js, React, TypeScript and Tailwind CSS and exported as a fully static site, it runs as a display-only demo: the league is fictional, everything comes from mock data, and sign-in and the admin area are simulated in the browser.",
+            "overviewImage": "summit-football-league-overview.webp",
+            "shortDescription": "A website for a fictional amateur football league with news, league tables, fixtures, club pages and an admin area with roles and an activity log.",
+            "featured": true,
+            "mobileVersion": true,
+            "date": "2026",
+            "colorTheme": [
+                "#0b6e8a",
+                "#003546",
+                "#7dd3fc"
+            ],
+            "technologies": [
+                "Next.js",
+                "React",
+                "TypeScript",
+                "Tailwind CSS",
+                "Lucide",
+                "React Icons",
+                "GitHub Actions",
+                "GitHub Pages",
+                "ESLint"
+            ],
+            "links": {
+                "link": [
+                    "https://github.com/AllenGleeson/nefl-frontend",
+                    "https://allengleeson.github.io/nefl-frontend/"
+                ],
+                "linkName": [
+                    "GitHub",
+                    "Live Site"
+                ]
+            },
+            "fields": {
+                "sectionTitle": [
+                    "News",
+                    "League Tables",
+                    "Fixtures & Results",
+                    "Club Pages",
+                    "Admin Dashboard",
+                    "Roles & User Management",
+                    "Demo Mode",
+                    "Accessible & Responsive"
+                ],
+                "descriptions": [
+                    "Featured stories, a searchable and paginated list of articles, and a page for each article. The home page adds a news carousel, the latest stories and the league’s partners.",
+                    "Standings for every men’s and women’s division, plus a grid of head-to-head results.",
+                    "Upcoming games and results that can be filtered by league or searched by club. Each match has its own page with the score.",
+                    "Every club in the league, each with its details, league positions, honours, a team formation, contacts and a map of its home ground.",
+                    "A management area with headline figures, quick actions and recent activity. Fixtures, clubs, leagues and news can be added, edited and removed, with bulk actions for several items at once.",
+                    "Staff can be invited, given roles and suspended. Admins can do everything; editors can do everything except manage users and delete items. Every delete asks for confirmation, and an activity log records each change.",
+                    "There is no backend: all content comes from mock data and nothing is saved or sent. Outside links are switched off and show a “This is a demo site” tooltip, and demo accounts on the login page let visitors try the admin area.",
+                    "Works on phones, tablets and desktops, and supports keyboard navigation and screen readers."
+                ]
+            },
+            "endDescriptions": {
+                "titles": [
+                    "Goal",
+                    "Challenges",
+                    "Final Thoughts"
+                ],
+                "descriptions": [
+                    "To build a modern, full-featured website for an amateur football league, covering everything visitors follow week to week as well as the tools league staff need to keep it up to date.",
+                    "Hosting a Next.js app as a static site on GitHub Pages meant serving it from a sub-path, so every image and asset path goes through a shared helper that works both locally and once deployed. Sign-in, roles and the admin area also had to be simulated entirely in the browser.",
+                    "The site is static by design, with consistent styling from Material 3 theme tokens and a shared button component. Pages read from a mock data layer, so connecting a real API later means replacing that layer rather than rewriting the pages."
+                ]
+            }
+        }
+    },
+    {
         "pk": 1,
         "slug": "aroundu",
         "fields": {
             "title": "AroundU",
             "overviewDescription": "AroundU is a location-based social media platform that connects users through geographic proximity. The application features an interactive Google Maps interface where users can discover nearby people, view location-tagged posts, and interact with their local community. Built with a Spring Boot GraphQL backend and a Next.js React frontend, the platform enables users to create posts with location data, manage friendships, and explore social connections within their geographic area.",
-            "overviewImage": "aroundu-overview.PNG",
+            "overviewImage": "aroundu-overview.webp",
             "shortDescription": "A location-based social media platform connecting users through geographic proximity with interactive map visualization, posts, and friend management.",
             "featured": true,
             "mobileVersion": false,

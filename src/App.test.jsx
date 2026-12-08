@@ -1,5 +1,5 @@
 import { render, screen, fireEvent } from '@testing-library/react';
-import { beforeEach, describe, expect, it } from 'vitest';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 import App from './App';
 import projects from './data/projects.json';
 
@@ -50,6 +50,23 @@ describe('App', () => {
     expect(screen.getByText(`Showing ${total} of ${total} projects`)).toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'Java' }));
     expect(screen.getByText(`Showing ${javaCount} of ${total} projects`)).toBeInTheDocument();
+  });
+
+  it('copies the contact email from the Work With Me section', async () => {
+    const writeText = vi.fn().mockResolvedValue();
+    Object.defineProperty(navigator, 'clipboard', { value: { writeText }, configurable: true });
+    renderAt('/');
+    expect(screen.getByRole('heading', { name: 'Work With Me' })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: /copy email/i }));
+    expect(writeText).toHaveBeenCalledWith('allen_gleeson@hotmail.com');
+    expect(await screen.findByText('Email address copied')).toBeInTheDocument();
+  });
+
+  it('lists projects newest first', () => {
+    const { container } = renderAt('/projects');
+    const years = [...container.querySelectorAll('.project-card-meta')].map((el) => Number(el.textContent.match(/\d{4}/)));
+    expect(years.length).toBe(projects.length);
+    expect(years).toEqual([...years].sort((a, b) => b - a));
   });
 
   it('shows a not found page for unknown routes', () => {

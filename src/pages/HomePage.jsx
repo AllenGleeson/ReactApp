@@ -1,6 +1,9 @@
 import AboutMe from '../features/home/AboutMe';
 import FeaturedProjects from '../features/projects/FeaturedProjects';
-import InDevelopment from '../features/home/InDevelopment';
+// "In Development" section is hidden for now. To show it again, uncomment this
+// import and <InDevelopment /> below, and update src/data/inDevelopment.json.
+// import InDevelopment from '../features/home/InDevelopment';
+import WorkWithMe from '../features/home/WorkWithMe';
 import Timeline from '../features/home/Timeline';
 import Skills from '../features/home/Skills';
 import Qualifications from '../features/home/Qualifications';
@@ -11,7 +14,8 @@ const HomePage = () => {
         <>
             <AboutMe />
             <FeaturedProjects />
-            <InDevelopment />
+            <WorkWithMe />
+            {/* <InDevelopment /> */}
             <Timeline />
             <section className="section" aria-labelledby="skills-heading">
                 <h2 id="skills-heading" className="section-heading">Skills &amp; Qualifications</h2>
