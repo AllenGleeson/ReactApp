@@ -3,10 +3,33 @@
 }
 
 /* ---------- Services ---------- */
+/* Same idea as the examples: fixed columns per breakpoint so no row is left half empty. */
 .service-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  grid-template-columns: 1fr;
   gap: 1.25rem;
+}
+
+/* Tablet: 2 columns. With an odd count, the first card spans the full row. */
+@media (min-width: 768px) {
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .service-card:first-child:nth-last-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Desktop: one row of 4. */
+@media (min-width: 992px) {
+  .service-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .service-card:first-child:nth-last-child(odd) {
+    grid-column: auto;
+  }
 }
 
 .service-card {
@@ -45,10 +68,54 @@
   margin: 2.5rem 0 1rem;
 }
 
+/* Cards fill every row: when the count doesn't divide evenly into the columns,
+   the leftover space goes to the first card(s) so no row has a gap. */
 .example-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  grid-template-columns: 1fr;
   gap: 1.25rem;
+}
+
+/* Tablet: 2 columns. With an odd count, the first card spans the full row. */
+@media (min-width: 768px) {
+  .example-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .example-card:first-child:nth-last-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  /* Keep the full-width image from getting too tall. */
+  .example-card:first-child:nth-last-child(odd) .example-media {
+    aspect-ratio: 21 / 9;
+  }
+}
+
+/* Desktop: 3 columns on a 6-track grid (each card spans 2).
+   1 left over: first card spans the row. 2 left over: first two share it. */
+@media (min-width: 992px) {
+  .example-grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .example-card,
+  .example-card:first-child:nth-last-child(odd) {
+    grid-column: span 2;
+  }
+
+  .example-card:first-child:nth-last-child(odd) .example-media {
+    aspect-ratio: 16 / 9;
+  }
+
+  .example-card:first-child:nth-last-child(3n + 1) {
+    grid-column: 1 / -1;
+  }
+
+  .example-card:first-child:nth-last-child(3n + 2),
+  .example-card:first-child:nth-last-child(3n + 2) + .example-card {
+    grid-column: span 3;
+  }
 }
 
 .example-card {

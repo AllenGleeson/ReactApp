@@ -62,6 +62,14 @@ describe('App', () => {
     expect(await screen.findByText('Email address copied')).toBeInTheDocument();
   });
 
+  it('shows the latest projects with live previews on the home page', () => {
+    renderAt('/');
+    const section = screen.getByRole('region', { name: 'Latest Work' });
+    const titles = [...section.querySelectorAll('h3')].map((h) => h.textContent);
+    expect(titles).toEqual(['Barron Sports', 'Summit Football League']);
+    expect(section.querySelectorAll('iframe').length).toBe(2);
+  });
+
   it('lists projects newest first', () => {
     const { container } = renderAt('/projects');
     const years = [...container.querySelectorAll('.project-card-meta')].map((el) => Number(el.textContent.match(/\d{4}/)));

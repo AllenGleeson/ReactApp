@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
 import './ProjectCard.css';
 import { overviewImageUrl, projectLinks, projectThemeVars } from './projectUtils';
+import NewTabIcon from '../../components/NewTabIcon';
 
 const MAX_TAGS = 4;
 
@@ -34,7 +35,7 @@ const ProjectCard = ({ project }) => {
                 <div className="project-card-links">
                     {projectLinks(project).map(({ href, label }) => (
                         <a key={href} href={href} target="_blank" rel="noopener noreferrer">
-                            {/github/i.test(label) ? <FaGithub /> : <FaExternalLinkAlt />} {label}
+                            {/github/i.test(label) ? <FaGithub /> : <FaExternalLinkAlt />} {label}{/github/i.test(label) && <NewTabIcon />}
                         </a>
                     ))}
                 </div>

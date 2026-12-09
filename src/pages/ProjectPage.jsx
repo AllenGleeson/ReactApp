@@ -7,6 +7,7 @@ import VimeoPlayer from '../features/projects/VimeoPlayer';
 import ProjectSummary from '../features/projects/ProjectSummary';
 import DeviceViewer from '../components/DeviceViewer';
 import { liveSiteUrl, overviewImageUrl, projectLinks, projectThemeVars } from '../features/projects/projectUtils';
+import NewTabIcon from '../components/NewTabIcon';
 
 const ProjectNav = ({ index }) => {
     const prev = projectsData[index - 1];
@@ -61,7 +62,7 @@ const ProjectPage = () => {
                     <div className="btn-row">
                         {projectLinks(project).map(({ href, label }) => (
                             <a key={href} href={href} className="btn-project" target="_blank" rel="noopener noreferrer">
-                                {/github/i.test(label) ? <FaGithub /> : <FaExternalLinkAlt />} {label}
+                                {/github/i.test(label) ? <FaGithub /> : <FaExternalLinkAlt />} {label}{/github/i.test(label) && <NewTabIcon />}
                             </a>
                         ))}
                     </div>

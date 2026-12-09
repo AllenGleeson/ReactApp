@@ -4,6 +4,7 @@ import { FaStore, FaShoppingCart, FaSlidersH, FaMagic, FaCopy, FaCheck, FaLinked
 import projects from '../projects/projectData';
 import { overviewImageUrl, projectThemeVars } from '../projects/projectUtils';
 import './WorkWithMe.css';
+import NewTabIcon from '../../components/NewTabIcon';
 
 const CONTACT_EMAIL = 'allen_gleeson@hotmail.com';
 
@@ -31,7 +32,7 @@ const SERVICES = [
 ];
 
 // Projects to show as examples, with a line about what each one demonstrates.
-const EXAMPLES = [
+export const EXAMPLES = [
     { slug: 'barron-sports', blurb: 'A live website for a shop in Ennis, with products, special offers and an admin area for staff.' },
     { slug: 'summit-football-league', blurb: 'A football league website with news, fixtures, club pages and a full admin area for league staff.' },
     { slug: 'ellas-design', blurb: 'An online shop for a clothing designer, with a cart, Stripe checkout and product management.' },
@@ -145,8 +146,8 @@ const WorkWithMe = () => {
                 </div>
                 <div className="contact-panel-actions">
                     <CopyEmail />
-                    <a href="https://www.linkedin.com/in/allen-gleeson" className="contact-alt-link">
-                        <FaLinkedin /> Or message me on LinkedIn
+                    <a href="https://www.linkedin.com/in/allen-gleeson" className="contact-alt-link" target="_blank" rel="noopener noreferrer">
+                        <FaLinkedin /> Or message me on LinkedIn <NewTabIcon />
                     </a>
                 </div>
             </div>

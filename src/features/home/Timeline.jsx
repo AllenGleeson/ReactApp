@@ -3,6 +3,7 @@ import 'react-vertical-timeline-component/style.min.css';
 import './Timeline.css';
 import { GraduationCap, Briefcase } from 'lucide-react';
 import timeline from '../../data/timeline.json';
+import ExpandableText from './ExpandableText';
 
 const Timeline = () => {
     return (
@@ -20,7 +21,7 @@ const Timeline = () => {
                             {fields.organisation}
                             {fields.location && ` · ${fields.location}`}
                         </div>
-                        {fields.description && <p>{fields.description}</p>}
+                        {fields.description && <ExpandableText text={fields.description} />}
                     </VerticalTimelineElement>
                 ))}
             </VerticalTimeline>

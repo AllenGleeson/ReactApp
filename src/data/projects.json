@@ -71,9 +71,9 @@
         "slug": "summit-football-league",
         "fields": {
             "title": "Summit Football League",
-            "overviewDescription": "Summit Football League is a website for an amateur football league. Visitors can follow news, league tables, fixtures and results, and club pages, while league staff get an admin area to manage all of it. Built with Next.js, React, TypeScript and Tailwind CSS and exported as a fully static site, it runs as a display-only demo: the league is fictional, everything comes from mock data, and sign-in and the admin area are simulated in the browser.",
+            "overviewDescription": "Summit Football League is a website for an amateur football league. Visitors can follow news, league tables, fixtures and results, and club pages, while league staff get an admin area to manage all of it. Built with Next.js, React, TypeScript and Tailwind CSS and exported as a fully static site, it runs as a display-only demo: everything comes from mock data, and sign-in and the admin area are simulated in the browser.",
             "overviewImage": "summit-football-league-overview.webp",
-            "shortDescription": "A website for a fictional amateur football league with news, league tables, fixtures, club pages and an admin area with roles and an activity log.",
+            "shortDescription": "A website for an amateur football league with news, league tables, fixtures, club pages and an admin area with roles and an activity log.",
             "featured": true,
             "mobileVersion": true,
             "date": "2026",

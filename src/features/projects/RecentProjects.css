@@ -1,0 +1,48 @@
+.recent-intro {
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+}
+
+.recent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.recent-project-panel {
+  border-top: 4px solid var(--project);
+}
+
+.recent-project-year {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: var(--project);
+  color: var(--on-project);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.recent-project-title {
+  font-size: 1.35rem;
+  margin: 0.75rem 0;
+}
+
+.recent-project-highlights {
+  padding-left: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.recent-project-highlights li {
+  margin-bottom: 0.25rem;
+}
+
+.recent-project-highlights li::marker {
+  color: var(--project);
+}
+
+.recent-project-panel .tag {
+  background: var(--surface-2);
+  border-left-color: var(--project);
+}

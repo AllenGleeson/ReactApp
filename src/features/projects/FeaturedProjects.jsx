@@ -3,8 +3,15 @@ import Carousel from 'react-bootstrap/Carousel';
 import './FeaturedProjects.css';
 import projects from './projectData';
 import { overviewImageUrl } from './projectUtils';
+import { recentProjects } from './RecentProjects';
+import { EXAMPLES } from '../home/WorkWithMe';
 
-const featured = projects.filter((project) => project.fields.featured);
+// Skip projects already shown elsewhere on the home page (Latest Work and Work With Me examples).
+const shownElsewhere = new Set([
+    ...recentProjects.map((project) => project.slug),
+    ...EXAMPLES.map((example) => example.slug),
+]);
+const featured = projects.filter((project) => project.fields.featured && !shownElsewhere.has(project.slug));
 
 const FeaturedProjects = () => {
     return (

@@ -2,6 +2,7 @@ import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
 import './InDevelopment.css';
 import inDevelopmentData from '../../data/inDevelopment.json';
 import DeviceViewer from '../../components/DeviceViewer';
+import NewTabIcon from '../../components/NewTabIcon';
 
 const InDevelopment = () => {
     const { title, siteUrl, githubUrl, description } = inDevelopmentData;
@@ -24,7 +25,7 @@ const InDevelopment = () => {
                             </a>
                             {githubUrl && (
                                 <a href={githubUrl} target="_blank" rel="noopener noreferrer" className="btn-outline-accent">
-                                    <FaGithub /> GitHub
+                                    <FaGithub /> GitHub <NewTabIcon />
                                 </a>
                             )}
                         </div>

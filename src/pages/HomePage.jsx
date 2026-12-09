@@ -1,4 +1,5 @@
 import AboutMe from '../features/home/AboutMe';
+import RecentProjects from '../features/projects/RecentProjects';
 import FeaturedProjects from '../features/projects/FeaturedProjects';
 // "In Development" section is hidden for now. To show it again, uncomment this
 // import and <InDevelopment /> below, and update src/data/inDevelopment.json.
@@ -13,6 +14,7 @@ const HomePage = () => {
     return (
         <>
             <AboutMe />
+            <RecentProjects />
             <FeaturedProjects />
             <WorkWithMe />
             {/* <InDevelopment /> */}
